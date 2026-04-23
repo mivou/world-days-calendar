@@ -1,0 +1,166 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20240104
+RRULE:FREQ=YEARLY
+SUMMARY:📚 Παγκόσμια Ημέρα Μπράιγ
+DESCRIPTION:Αφιερωμένη στο σύστημα γραφής για άτομα με προβλήματα όρασης.
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20240204
+RRULE:FREQ=YEARLY
+SUMMARY:🎗️ Παγκόσμια Ημέρα κατά του Καρκίνου
+DESCRIPTION:Ευαισθητοποίηση για την πρόληψη και θεραπεία του καρκίνου.
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20240211
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Γυναίκες & Κορίτσια στην Επιστήμη
+DESCRIPTION:Προώθηση της ισότητας στην επιστημονική κοινότητα.
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20240308
+RRULE:FREQ=YEARLY
+SUMMARY:👩 Παγκόσμια Ημέρα της Γυναίκας
+DESCRIPTION:Αναγνώριση των δικαιωμάτων και επιτευγμάτων των γυναικών.
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20240320
+RRULE:FREQ=YEARLY
+SUMMARY:😊 Διεθνής Ημέρα Ευτυχίας
+DESCRIPTION:Ανάδειξη της σημασίας της ευημερίας και της ευτυχίας.
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20240321
+RRULE:FREQ=YEARLY
+SUMMARY:✊ Ημέρα κατά του Ρατσισμού
+DESCRIPTION:Καταπολέμηση διακρίσεων και ανισοτήτων.
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20240402
+RRULE:FREQ=YEARLY
+SUMMARY:🧩 Παγκόσμια Ημέρα Αυτισμού
+DESCRIPTION:Ενημέρωση και αποδοχή του αυτισμού.
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20240407
+RRULE:FREQ=YEARLY
+SUMMARY:🏥 Παγκόσμια Ημέρα Υγείας
+DESCRIPTION:Προώθηση της υγείας και της πρόσβασης σε υπηρεσίες υγείας.
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20240422
+RRULE:FREQ=YEARLY
+SUMMARY:🌍 Ημέρα της Γης
+DESCRIPTION:Ευαισθητοποίηση για την προστασία του περιβάλλοντος.
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20240515
+RRULE:FREQ=YEARLY
+SUMMARY:👨‍👩‍👧 Ημέρα Οικογένειας
+DESCRIPTION:Ανάδειξη της σημασίας της οικογένειας στην κοινωνία.
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20240517
+RRULE:FREQ=YEARLY
+SUMMARY:🏳️‍🌈 Ημέρα κατά της Ομοφοβίας
+DESCRIPTION:Καταπολέμηση διακρίσεων λόγω σεξουαλικού προσανατολισμού.
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20240605
+RRULE:FREQ=YEARLY
+SUMMARY:🌱 Παγκόσμια Ημέρα Περιβάλλοντος
+DESCRIPTION:Δράσεις για την προστασία της φύσης.
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20240620
+RRULE:FREQ=YEARLY
+SUMMARY:🕊️ Παγκόσμια Ημέρα Προσφύγων
+DESCRIPTION:Στήριξη των ανθρώπων που αναγκάζονται να εγκαταλείψουν τα σπίτια τους.
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20240910
+RRULE:FREQ=YEARLY
+SUMMARY:💛 Πρόληψη Αυτοκτονίας
+DESCRIPTION:Ενημέρωση και στήριξη για την ψυχική υγεία.
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20240921
+RRULE:FREQ=YEARLY
+SUMMARY:☮️ Παγκόσμια Ημέρα Ειρήνης
+DESCRIPTION:Προώθηση της ειρήνης και της μη βίας.
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20241001
+RRULE:FREQ=YEARLY
+SUMMARY:👴 Ημέρα Ηλικιωμένων
+DESCRIPTION:Σεβασμός και φροντίδα για τους ηλικιωμένους.
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20241010
+RRULE:FREQ=YEARLY
+SUMMARY:🧠 Παγκόσμια Ημέρα Ψυχικής Υγείας
+DESCRIPTION:Ευαισθητοποίηση για θέματα ψυχικής υγείας.
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20241016
+RRULE:FREQ=YEARLY
+SUMMARY:🍎 Παγκόσμια Ημέρα Διατροφής
+DESCRIPTION:Ανάδειξη της σημασίας σωστής διατροφής.
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20241114
+RRULE:FREQ=YEARLY
+SUMMARY:💉 Παγκόσμια Ημέρα Διαβήτη
+DESCRIPTION:Ενημέρωση για τον διαβήτη και την πρόληψη.
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20241125
+RRULE:FREQ=YEARLY
+SUMMARY:🚫 Βία κατά των Γυναικών
+DESCRIPTION:Εξάλειψη της έμφυλης βίας.
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20241201
+RRULE:FREQ=YEARLY
+SUMMARY:🎗️ Παγκόσμια Ημέρα κατά του AIDS
+DESCRIPTION:Ενημέρωση και πρόληψη HIV/AIDS.
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20241203
+RRULE:FREQ=YEARLY
+SUMMARY:♿ Ημέρα Ατόμων με Αναπηρία
+DESCRIPTION:Προώθηση ισότητας και προσβασιμότητας.
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20241210
+RRULE:FREQ=YEARLY
+SUMMARY:⚖️ Ανθρώπινα Δικαιώματα
+DESCRIPTION:Προστασία των θεμελιωδών δικαιωμάτων.
+END:VEVENT
+
+END:VCALENDAR
